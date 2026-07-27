@@ -25,3 +25,4 @@ Objetivos
 - Simular el movimiento de un vehículo.
 - Mostrar coordenadas GPS en la terminal.
 - Preparar la base para enviar datos a "systemStar".
+- Configurar el entonno correctamente
